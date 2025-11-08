@@ -1,0 +1,13 @@
+import streamlit as st
+from openai import OpenAI
+
+client = OpenAI(
+    project_key="your_project_key_here"
+)
+
+client  = OpenAI()
+
+st.title("Flashcard Generator")
+
+topic = st.text_input("Enter a topic for flashcards:")
+
